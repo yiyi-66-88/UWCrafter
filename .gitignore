@@ -101,3 +101,12 @@ __pycache__/
 *.tmp
 *.part
 *.download
+
+# Experiment frame caches
+data/anchors/.ipynb_checkpoints/
+outputs/garden/.ipynb_checkpoints/
+outputs/garden/particles_canonical_frames/
+outputs/garden/04_particle_projection_frames/
+outputs/garden/05_particle_depth_frames/
+outputs/garden/05_particle_depth_compare_frames/
+outputs/underwater_physics_frames/
