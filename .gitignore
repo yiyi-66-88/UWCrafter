@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Model weights
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# Raw / generated data
+data/raw/*
+data/frames/*
+data/depth/*
+data/geometry/*
+data/particles/*
+data/processed/*
+
+# Keep directory structures
+!data/raw/.gitkeep
+!data/frames/.gitkeep
+!data/depth/.gitkeep
+!data/geometry/.gitkeep
+!data/particles/.gitkeep
+!data/processed/.gitkeep
+
+# Third party repositories
+third_party/
+
+# Large numerical files
+*.npy
+*.npz
+
+# Cache
+.cache/
+huggingface/
+modelscope/
+wandb/
+
+# Logs / temp
+logs/
+tmp/
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
