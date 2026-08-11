@@ -56,3 +56,48 @@ tmp/
 .DS_Store
 .vscode/
 .idea/
+
+# ==============================
+# UWCrafter generated / large data
+# ==============================
+
+# Model weights
+models/
+third_party/VACE/models/
+
+# External repositories
+third_party/Depth-Anything-3/
+third_party/VACE/
+third_party/Wan2.1/
+
+# Datasets
+datasets/
+
+# Large generated data
+data/frames/
+data/geometry/
+data/depth/
+data/particles/
+
+# VACE runtime inputs
+data/vace_inputs/
+
+# Generated frame sequences
+outputs/*_frames/
+outputs/underwater_physics_frames/
+
+# Python / notebook cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.part
+*.download

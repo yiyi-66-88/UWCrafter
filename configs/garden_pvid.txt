@@ -1,0 +1,33 @@
+A photorealistic submerged garden environment viewed by a smoothly moving camera.
+
+The original round wooden table, central vase, stone pavement, vegetation,
+brick structures, fence and background architecture remain geometrically
+and semantically consistent with the input video.
+
+The entire scene is submerged underwater with physically plausible blue-green
+wavelength attenuation, depth-dependent volumetric scattering, reduced distant
+contrast and soft underwater haze.
+
+Fine suspended particles continuously drift through the three-dimensional water
+volume following gentle water currents and turbulence. Small bubbles rise
+naturally upward with buoyancy, while occasional lightweight underwater debris
+moves slowly with drag, weak gravity and local turbulent flow.
+
+Particles exhibit camera-consistent parallax and correct depth relationships
+with the surrounding scene.
+
+Subtle underwater caustics and soft volumetric light rays appear across surfaces.
+Vegetation exhibits gentle underwater motion without changing its original
+identity or spatial layout.
+
+Preserve the original camera trajectory, scene geometry, object identity,
+round table, central vase and background structures throughout the video.
+
+Maintain temporally stable underwater appearance and physically coherent particle
+motion across all frames.
+
+No people.
+No large fish.
+No abrupt structural changes.
+No hallucinated objects.
+No camera trajectory changes.

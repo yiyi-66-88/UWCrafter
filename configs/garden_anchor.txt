@@ -1,0 +1,50 @@
+[Pscene]
+An outdoor residential garden scene viewed from a moving camera.
+A large circular wooden table occupies the foreground and center of the frame.
+A decorative vase with dried fan-shaped leaves stands at the center of the table.
+The foreground consists of stone paving, while the middle ground contains grass.
+Dense shrubs, bushes and garden plants surround the scene.
+A brick wall, wooden fence and dark doorway appear in the background.
+The scene is illuminated by natural daylight.
+The camera view should preserve the original table, vase, paving, vegetation,
+brick structures and spatial layout.
+
+[Pimg]
+Transform this outdoor garden scene into a realistic submerged underwater environment
+while strictly preserving the original camera viewpoint, scene geometry, object layout,
+round wooden table, central vase, stone pavement, vegetation and background structures.
+
+Replace the atmospheric medium with clear but slightly turbid seawater.
+Apply physically plausible blue-green underwater color attenuation, with red wavelengths
+strongly reduced and distant regions becoming progressively cooler and hazier.
+
+The wooden table should remain clearly recognizable, but appear waterlogged and aged,
+with subtle algae, marine growth and sediment deposits.
+The central vase should remain in the same position and retain its overall shape,
+but appear weathered and partially covered by underwater encrustation.
+
+Convert the surrounding grass, shrubs and garden plants into believable submerged
+aquatic vegetation while preserving their original spatial positions and silhouettes.
+
+Introduce soft underwater volumetric scattering, depth-dependent haze,
+subtle caustic lighting, suspended microscopic particles and a small number of bubbles.
+
+Do not add people, large animals or large fish.
+Do not change the original composition or camera viewpoint.
+Do not remove the table or central vase.
+The final image should be photorealistic and clearly underwater.
+
+[Pvid]
+A photorealistic submerged garden environment viewed by a smoothly moving camera.
+The original round wooden table, central vase, stone pavement, plants and background
+architecture remain structurally consistent with the input video.
+
+The entire scene is underwater with realistic blue-green wavelength attenuation,
+depth-dependent volumetric scattering and soft underwater haze.
+Fine suspended particles drift continuously through the water volume,
+with occasional small bubbles rising upward.
+Subtle caustic lighting and volumetric light rays appear across surfaces.
+
+The underwater appearance remains temporally stable across all frames.
+Scene geometry, camera motion and object identity must be preserved.
+No people, no large fish, no abrupt structural changes and no hallucinated objects.
